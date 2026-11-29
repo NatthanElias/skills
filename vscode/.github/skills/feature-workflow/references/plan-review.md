@@ -8,7 +8,7 @@ Run this review **once** after the complete `plan.md` passes `validate_plan.py` 
 
 Follow [orchestrate-vscode](../../orchestrate-vscode/SKILL.md):
 - Dispatch `plan-reviewer` by exact name without overriding its model.
-- When the planner runs on the same model family as `plan-reviewer` (GPT), dispatch a general subagent on `Claude Opus 5.5 (copilot)` instead and copy `plan-reviewer`'s limits and rubric into the brief.
+- When the planner runs on the same model family as `plan-reviewer` (GPT), dispatch a general subagent on `claude-opus-5.5` instead and copy `plan-reviewer`'s limits and rubric into the brief.
 - Preload only `request.md` (verbatim), `plan.md`, repository root(s) and bindings, applicable `.specs/constraints/` paths, and the team standards doc named in Team additions. Include no chat history, author summary, or hints.
 - Plan review is **advisory**: if no subagent tool exists or dispatch fails (including model-tier refusal), record `**Plan review:** skipped - <reason>` in `plan.md` and proceed to Risk-Ledger Approval.
 

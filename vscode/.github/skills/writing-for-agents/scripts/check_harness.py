@@ -19,6 +19,31 @@ def require(condition, message):
         raise ValueError(message)
 
 
+def _frontmatter_tools(header):
+    """Return normalized tool names from YAML front matter (inline list or block list), or None."""
+    lines = header.splitlines()
+    for index, line in enumerate(lines):
+        match = re.match(r"^tools:\s*(.*)$", line)
+        if not match:
+            continue
+        rest = match.group(1).strip()
+        if rest:
+            if rest.startswith("[") and rest.endswith("]"):
+                raw = [item.strip().strip("'\"") for item in rest[1:-1].split(",") if item.strip()]
+            else:
+                raw = [item.strip().strip("'\"") for item in rest.split(",") if item.strip()]
+            return {item.lower() for item in raw}
+        items = []
+        for follow in lines[index + 1:]:
+            if follow and not follow[0].isspace():
+                break
+            item = re.match(r"^\s+-\s+(.+?)\s*$", follow)
+            if item:
+                items.append(item.group(1).strip().strip("'\"").lower())
+        return set(items)
+    return None
+
+
 def prose(text):
     lines, fence = [], None
     for line in text.splitlines():
@@ -63,8 +88,17 @@ def harness(root):
         if agent.name == "README.md":
             continue
         text = agent.read_text(encoding="utf-8")
-        require("user-invocable: false" in text and "agents: []" in text,
-                f"Unbounded helper: {agent}")
+        require(text.startswith("---\n") and "\n---\n" in text, f"Missing front matter: {agent}")
+        header = text.split("---\n", 2)[1]
+        require(re.search(r"^user-invocable:\s*false\s*$", header, re.M),
+                f"User-invocable helper: {agent}")
+        require(re.search(r"^target:\s*github-copilot\s*$", header, re.M),
+                f"Missing Copilot harness target in {agent}")
+        require(not re.search(r"^agents:\s*", header, re.M),
+                f"Legacy Local-only 'agents' field in {agent}; bound subagents by omitting 'agent' from tools")
+        tools = _frontmatter_tools(header)
+        require(tools is not None and "agent" not in tools and "*" not in tools,
+                f"Unbounded helper tools in {agent}: declare explicit tools without 'agent' or '*'")
     hooks_dir = github / "hooks"
     if hooks_dir.is_dir():
         for hook_path in sorted(hooks_dir.glob("*.json")):

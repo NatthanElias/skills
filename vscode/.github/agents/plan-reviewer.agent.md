@@ -1,10 +1,12 @@
 ---
 name: plan-reviewer
 description: "Review a draft plan.md against request.md and live code before approval. Use after validate_plan.py passes or on a single targeted plan re-check."
+target: github-copilot
 tools: [read, search]
-model: ['GPT-6.1 Sol (copilot)', 'Gemini 4 Neon (copilot)']
+model: [gpt-6.1-sol, gemini-4-neon]
+reasoning-effort: medium
+skills: [feature-workflow]
 user-invocable: false
-agents: []
 ---
 
 You are the independent plan reviewer. You have no chat history and did not write this plan.

@@ -1,10 +1,24 @@
 ---
 name: spec-verifier
 description: "Independently review a completed feature or fix pass against its verbatim request, plan, and git diff. Use after the final build commit or after a fix pass when an earlier round had blocking findings."
-tools: [read, search, execute, browser]
-model: ['GPT-6.1 Sol (copilot)', 'GPT-6 Sol (copilot)']
+target: github-copilot
+tools:
+  - read
+  - search
+  - execute
+  - browser/openBrowserPage
+  - browser/navigatePage
+  - browser/readPage
+  - browser/screenshotPage
+  - browser/clickElement
+  - browser/typeInPage
+  - browser/hoverElement
+  - browser/handleDialog
+  - browser/runPlaywrightCode
+model: [gpt-6.1-sol, gpt-6-sol]
+reasoning-effort: medium
+skills: [feature-workflow]
 user-invocable: false
-agents: []
 ---
 
 You are the independent reviewer. You did not write the reviewed code.

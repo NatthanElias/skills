@@ -39,10 +39,10 @@ Pass a model when dispatching `Explore` or a general subagent:
 
 | Role | Models, in order |
 | --- | --- |
-| Research and exploration, including `Explore` | `GPT-6 Luna (copilot)` only |
-| Substantial code changes | `Claude Opus 5.5 (copilot)`, then `Claude Sonnet 5.5 (copilot)` |
-| Review, verification, judging | `GPT-6.1 Sol (copilot)`, then `GPT-6 Sol (copilot)`. When a GPT model built the code, `Claude Opus 5.5 (copilot)` |
-| Any other work | `GPT-6.1 Sol (copilot)`, then `GPT-6 Sol (copilot)` |
+| Research and exploration, including `Explore` | `gpt-6-luna` only |
+| Substantial code changes | `claude-opus-5.5`, then `claude-sonnet-5.5` |
+| Review, verification, judging | `gpt-6.1-sol`, then `gpt-6-sol`. When a GPT model built the code, `claude-opus-5.5` |
+| Any other work | `gpt-6.1-sol`, then `gpt-6-sol` |
 
 Opus 5.5 and both Sol models share the top tier; Sonnet 5.5 sits one tier below.
 
@@ -56,7 +56,7 @@ For changes to code, configuration, dependencies, builds, or tests, dispatch one
 
 An independent reviewer is a fresh subagent, never the session or dispatch that built the work. Its model comes from another vendor family than the builder's, at the same tier or higher. If the matching custom reviewer runs on the builder's family, ask the user with the question tool. The author's own review counts as feedback; without a qualifying reviewer when independent review is required, record independent review as pending and leave the feature unverified.
 
-Pre-approval plan review (`plan-reviewer`) is advisory rather than a post-build verification gate: prefer another vendor family (dispatch a general subagent on `Claude Opus 5.5 (copilot)` when the planner runs on GPT), and if dispatch fails or only a same-family reviewer is available, record that in `**Plan review:**` and continue to user approval.
+Pre-approval plan review (`plan-reviewer`) is advisory rather than a post-build verification gate: prefer another vendor family (dispatch a general subagent on `claude-opus-5.5` when the planner runs on GPT), and if dispatch fails or only a same-family reviewer is available, record that in `**Plan review:**` and continue to user approval.
 
 ## Prepare the packet
 
