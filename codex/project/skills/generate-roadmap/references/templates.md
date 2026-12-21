@@ -20,13 +20,13 @@ Demo story: <who uses the product, what they do, and what they see at the end.>
 ## Constraints
 
 - Output language: <the language confirmed by the team for all three documents>.
-- Deadline: <YYYY-MM-DD>. The date is fixed, and the cut line moves when time runs short.
+- Target date: <YYYY-MM-DD>, a <hard deadline or planning target>, set by <what sets the date>. <For a hard deadline: The date stays, and the cut line moves up when time runs short.> <For a planning target: Incremental work ships as a smaller cut, and the date moves only for a change that would otherwise force rework.>
 - Developers: <count>, <names or labels>.
 - Must budget: <whether the team judged that the Must items fit in about 60% of the time, and what it changed if not>.
 
 ## Schedule
 
-The chart spreads the scope features over the fronts in working days, up to the demo on <YYYY-MM-DD>. Only the milestone dates are fixed. The feature dates are a proposal, and the team revises them at each checkpoint.
+The chart spreads the scope features over the fronts in working days, up to the demo on <YYYY-MM-DD>. The milestone dates are the plan the team agreed. The feature dates are a proposal, and the team revises them at each checkpoint.
 
 ```mermaid
 %%{init: {
@@ -236,7 +236,7 @@ Roadmap: <link to ROADMAP.md>. Each line records one decision that changes somet
 
 ### Decision log rules
 
-- Log a decision only when it changes something the roadmap records: the output language, the goal or demo story, the deadline or a milestone date, the team or a front's owner, the scope or cut line, or a contract between fronts. Log a technical constraint only when the team agreed it in a roadmap session or checkpoint. A choice one developer makes inside a feature, such as a story's failure behavior or a library choice, goes in that feature's plan, and in a `.specs/constraints/` record when it reaches past the feature. `DECISIONS.md` is for people; coding agents follow the records under `.specs/constraints/`.
+- Log a decision only when it changes something the roadmap records: the output language, the goal or demo story, the target date, its kind, or a milestone date, the team or a front's owner, the scope or cut line, or a contract between fronts. Log a technical constraint only when the team agreed it in a roadmap session or checkpoint. A choice one developer makes inside a feature, such as a story's failure behavior or a library choice, goes in that feature's plan, and in a `.specs/constraints/` record when it reaches past the feature. `DECISIONS.md` is for people; coding agents follow the records under `.specs/constraints/`.
 - Write each decision as one line of one sentence: `- D-<NN> <emoji> **[<TAG>]** IN THE CONTEXT OF *<challenge>*, WE CHOSE *<solution>* TO ACHIEVE *<benefit>*, ACCEPTING *<trade-off>*.` End the sentence after the benefit when the decision has no real trade-off.
 - Pick the one tag from the legend that fits. Write tags uppercase and in English in every project, so a `grep` for the tag finds them.
 - Write the connecting words and the slot text in the confirmed output language. Write the connecting words in capitals, so each slot stands out from them. In Portuguese the formula reads: `NO CONTEXTO DE *<desafio>*, ESCOLHEMOS *<solução>* PARA OBTER *<benefício>*, ACEITANDO *<trade-off>*.`

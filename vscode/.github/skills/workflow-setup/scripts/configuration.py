@@ -7,7 +7,7 @@ from urllib.parse import unquote, urlsplit
 
 
 DAILY = (
-    "workflow-setup", "workspace-analysis", "generate-roadmap", "feature-workflow", "diagnosing-bugs",
+    "workflow-setup", "workspace-analysis", "generate-roadmap", "vision", "feature-workflow", "diagnosing-bugs",
     "handoff", "grill-me", "explain", "unslop", "technical-writing", "writing-for-agents",
     "adversarial-senior-review", "orchestrate-vscode",
 )

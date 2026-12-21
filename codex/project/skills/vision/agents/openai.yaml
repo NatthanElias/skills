@@ -1,0 +1,3 @@
+interface:
+  display_name: "Vision"
+  short_description: "Draft or refresh docs/VISION.md with the team"

@@ -51,6 +51,7 @@ The `vscode/.github/` bundle is the source of the shared skills. Each harness fo
 | `workflow-setup` | Project | VS Code, Codex, OpenCode, Claude Code | Bundle port |
 | `feature-workflow` | Project | VS Code, Codex, OpenCode, Claude Code | Bundle port |
 | `generate-roadmap` | Project | VS Code, Codex, OpenCode, Claude Code | Bundle port |
+| `vision` | Project | VS Code, Codex, OpenCode, Claude Code | Bundle port |
 | `workspace-analysis` | Project | VS Code | Bundle only |
 | `orchestrate-vscode` | Project | VS Code | Bundle only |
 

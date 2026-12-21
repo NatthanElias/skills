@@ -8,7 +8,8 @@ This folder holds the Claude Code port of the VS Code project workflow for one G
 | --- | --- |
 | `workflow-setup` | Interviews you about the repository and writes the always-on `CLAUDE.md` and the setup records under `docs/harness/`. |
 | `feature-workflow` | Takes one feature from spec through plan, build, and independent review, with records under `.specs/`. |
-| `generate-roadmap` | Splits a PoC, an MVP, or the next phase of an existing project, with a fixed deadline, into parallel developer fronts before feature planning. It updates the roadmap at milestones and archives each finished phase. |
+| `generate-roadmap` | Splits a PoC, an MVP, or the next phase of an existing project, with a goal and a target date, into parallel developer fronts before feature planning. It updates the roadmap at milestones and archives each finished phase. |
+| `vision` | Drafts, stress-tests, and refreshes `docs/VISION.md` with the team, so plans settle gray areas from the project's direction instead of asking. Adapted from [kunchenguid/vision](https://github.com/kunchenguid/vision) under the MIT License. |
 
 | Agent | File | Role |
 | --- | --- | --- |

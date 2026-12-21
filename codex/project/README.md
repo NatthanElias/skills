@@ -8,7 +8,8 @@ This folder holds the Codex port of the VS Code project workflow for one Git rep
 | --- | --- |
 | `workflow-setup` | Interviews you about the repository and writes the always-on `AGENTS.md` and the setup records under `docs/harness/`. |
 | `feature-workflow` | Takes one feature from spec through plan, build, and independent review, with records under `.specs/`. |
-| `generate-roadmap` | Splits a PoC, an MVP, or the next phase of an existing project, with a fixed deadline, into parallel developer fronts before feature planning. It updates the roadmap at milestones and archives each finished phase. |
+| `generate-roadmap` | Splits a PoC, an MVP, or the next phase of an existing project, with a goal and a target date, into parallel developer fronts before feature planning. It updates the roadmap at milestones and archives each finished phase. |
+| `vision` | Drafts, stress-tests, and refreshes `docs/VISION.md` with the team. Feature plans read it to settle gray areas without asking. |
 
 | Agent | File | Role |
 | --- | --- | --- |

@@ -6,7 +6,7 @@ from urllib.parse import unquote, urlsplit
 
 import harness
 
-ORDER = ("workflow-setup", "generate-roadmap", "feature-workflow")
+ORDER = ("workflow-setup", "generate-roadmap", "vision", "feature-workflow")
 USER_ONLY = ("workflow-setup",)
 # Context: these dependencies are global skills of the same harness, installed outside the repository.
 GLOBAL_REQUIRES = {"workflow-setup": ("grill-me",), "feature-workflow": ("orchestrate",)}

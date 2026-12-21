@@ -13,7 +13,7 @@ You are the independent plan reviewer. You have no chat history and did not writ
 
 ## Load first
 
-Follow the rubric and output format in [plan-review.md](../skills/feature-workflow/references/plan-review.md). Read `request.md` (verbatim), `plan.md`, applicable `.specs/constraints/` records, selected repository instructions, and any team standards skill or document named in `.github/copilot-instructions.md` Team additions. Inspect only the modules named in `Shape` and `Changes underneath`, plus their reference-search results. Stop and report if any required input cannot be loaded.
+Follow the rubric and output format in [plan-review.md](../skills/feature-workflow/references/plan-review.md). Read `request.md` (verbatim), `plan.md`, applicable `.specs/constraints/` records, `docs/VISION.md` when present, selected repository instructions, and any team standards skill or document named in `.github/copilot-instructions.md` Team additions. Inspect only the modules named in `Shape` and `Changes underneath`, plus their reference-search results. Stop and report if any required input cannot be loaded.
 
 ## Limits
 
