@@ -196,6 +196,9 @@ def entry_text(settings, selected, skills, single, project, feature_root):
                     "`python3 .github/skills/feature-workflow/scripts/constraints.py list` for the areas and paths "
                     "you touch, and conform to each record or ask to supersede it. `docs/roadmap/DECISIONS.md` is "
                     "for people, never a coding constraint.")
+    if "vision" in skills:
+        team.append("- Vision: when `docs/VISION.md` exists, read it before choosing between valid options, "
+                    "prefer the option it supports, and name the line that decided.")
     documents = settings.get("documents", {})
     for label in documents:
         one_line(label, "document label", (":", "|"))

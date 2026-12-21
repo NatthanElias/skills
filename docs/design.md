@@ -80,6 +80,7 @@ Each kind of memory has its own audience and home:
 | Memory | Read by | Lives in | Committed |
 | --- | --- | --- | --- |
 | Constraints | Coding agents | `.specs/constraints/`, one file per rule + `INDEX.md` | Yes, with the feature |
+| Vision | Planning and building agents | `docs/VISION.md`, in English, when the team writes one with `vision` | Yes |
 | Team decisions | People | `docs/roadmap/DECISIONS.md`, when the roadmap exists | Yes |
 | Feature artifacts | The feature's sessions | `.specs/features/<feature>/` (`request.md`, `plan.md`, `captures/`, `review.md`) | No, git-ignored |
 
@@ -107,7 +108,7 @@ These choices keep the instructions small and stable:
 - **Setup owns only its marked parts.** Team text outside the markers survives each sync, and a conflicting edit inside them stops setup.
 - **Instructions name the target behavior.** A hard prohibition comes paired with what to do instead. This is a house rule, not a measured effect.
 - **Each rule has one owner.** Other files link to it.
-- **Borrowing beats inventing.** `feature-workflow` adapts `tlc-spec-lean` 3.2.0 and `diagnosing-bugs` adapts Matt Pocock's skill. `ATTRIBUTION.md` files record the changes.
+- **Borrowing beats inventing.** `feature-workflow` adapts `tlc-spec-lean` 3.2.0, `diagnosing-bugs` adapts Matt Pocock's skill, and `vision` adapts kunchenguid's skill. `ATTRIBUTION.md` files record the changes.
 
 ## What this asks of you
 

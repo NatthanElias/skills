@@ -5,7 +5,7 @@ The one artifact a human reads to approve or challenge the work before code is w
 ## Before asking anything
 
 1. **Save the request verbatim** under `## Request` in `.specs/features/<feature>/request.md`—every sentence as given, with attached capture paths listed. Keep workflow state lines above the first `## ` heading so user text never spoofs state. The reviewer reads `request.md` from disk after chat compacts.
-2. **Read constraints and ground in code:** Run `python3 .github/skills/feature-workflow/scripts/constraints.py list` for expected areas and paths. Read accepted requirements/tickets, repository instructions, current code, callers, tests, and CI. Resolve findable facts in order: code/conventions → project docs → library docs → web (keep proprietary code, customer data, and internal URLs out of external tools).
+2. **Read constraints and ground in code:** Run `python3 .github/skills/feature-workflow/scripts/constraints.py list` for expected areas and paths. Read accepted requirements/tickets, repository instructions, `docs/VISION.md` when present, current code, callers, tests, and CI. Resolve findable facts in order: code/conventions → project docs → library docs → web (keep proprietary code, customer data, and internal URLs out of external tools).
 3. **Open every binding source in full** (every capture, frame, and state) before writing the first criterion. If a binding source is unreachable, ask for the exported files as a `blocks` question.
 4. **Check baseline:** Run baseline build, test, and lint commands individually (never masking a failure with `;`) once (except in a [greenfield first feature](#greenfield-first-feature)). A failing baseline stops work unless the user explicitly accepts the named failure.
 5. **Size the feature early:** Keep the feature small enough for one end-to-end review; use [orchestrate-vscode](../../orchestrate-vscode/SKILL.md)'s advisory size helper when a change looks large (~150k estimated tokens). If it would grow too broad to review in one pass, propose a split into accepted sub-features that preserve cross-slice acceptance criteria so each accepted feature keeps one fresh reviewer and one `review.md`.
@@ -25,10 +25,21 @@ Walk every applicable surface before building your question list; each exposed d
 - **Collection:** grouping, naming, ordering, duplicates, out-of-pattern exceptions.
 
 ### How to ask
-A gray area is a product or design decision that has more than one defensible answer and is not settled by code, constraints, or accepted requirements. Ask every gray area before drafting `plan.md`—never hide a gray area as an `Assumptions` row to save a question.
+A gray area is a product or design decision that has more than one defensible answer and is not settled by code, constraints, accepted requirements, or `docs/VISION.md`. Ask every gray area before drafting `plan.md`—never hide a gray area as an `Assumptions` row to save a question.
+
+Pass every open choice through these filters, in order, before it becomes a question:
+
+1. **Findable:** code, docs, tickets, or a constraint answer it. Resolve it and cite the source.
+2. **Settled by the vision:** a line of an approved `docs/VISION.md` picks one option, nothing in the request says otherwise, and the choice is reversible (no `Landing` door). A vision whose approval line still reads `draft` settles nothing. Decide it without asking: record it in `Assumptions` with rationale `vision: "<quoted line>"` and `Confirmed?` set to `vision`. A line that only leans one way, one you must stretch to cover the case, or one another line pulls against, settles nothing: ask, quote the lines, and recommend the option they lean toward.
+3. **Invisible:** neither option changes what a user, a consumer, or an operator sees, and code review can reverse it. Leave it to code, and neither ask nor record it.
+4. **Ask** everything that remains.
+
+When `docs/VISION.md` exists, post **Settled by the vision** in chat before each `ask_user` call, and also when no question remains: one line per decision the vision settled since the last list, with the choice and the quoted line. The user can overturn any of them in their reply.
+
+When the request or an answer contradicts a vision line, quote the line and ask once, with three options: follow the vision; make an exception for this feature (rationale `vision exception: "<line>" - user: "<their words>"`, `Confirmed? y`); or amend the vision by the `## Amendments` rule at the end of `docs/VISION.md`, committed on its own so the merge request shows it to reviewers.
 
 - Work in **frontier rounds** modeled on [grill-me](../../grill-me/SKILL.md): map open choices as a decision tree, then put every ready decision whose prerequisites are settled into **one** `ask_user` call (`header`, `question` of 40 words or fewer, concrete `options` with a recommended default). Order highest stakes first (one-way doors, contracts, then UI states) and cap each round at ~6 questions; if a round needs more than ~8, propose splitting the feature.
-- Put each decision's context and trade-offs in chat before the call so the user can decide without opening other files. For **one-way-door** options, add one *"fails if..."* line per option so the chosen rationale drops directly into `Landing`'s `Alternative rejected` column.
+- Put each decision's context and trade-offs in chat before the call so the user can decide without opening other files. Write them for a developer new to this codebase: the situation in plain words, what each option changes for the people who use the result, and why you recommend one. Mark a one-way door as hard to undo, so the user knows when to bring in the team. For **one-way-door** options, add one *"fails if..."* line per option so the chosen rationale drops directly into `Landing`'s `Alternative rejected` column.
 - Ask only real open questions. When zero gray areas remain after reading the code and walking surfaces, draft `plan.md` directly.
 - `"You decide"` is an answer: record it in `Assumptions` with `Confirmed? y` and rationale `user delegated`. Write `user delegated` only when the user actually said it.
 - Mark every user-answered decision `Confirmed? y` in `Assumptions` immediately in the turn it arrives so compaction keeps it and Risk-Ledger Approval never asks it twice. Use `n` only for an unconfirmed safe default.
@@ -123,7 +134,7 @@ Keep the two halves contiguous in this order: **Half 1 (What must be true)** (`P
 
 | Assumption | Chosen default | Rationale | Confirmed? |
 | --- | --- | --- | --- |
-| <ambiguity> | <default> | <why> | y/n |
+| <ambiguity> | <default> | <why, or `vision: "<quoted line>"`> | y/n/vision |
 
 **Open questions:** none - all resolved or logged above.
 
@@ -208,15 +219,17 @@ New: <entities/relations or `nothing - read only`>. One-way constraints: <constr
    - a clickable link to `.specs/features/<feature>/plan.md`,
    - `plan-reviewer`'s verbatim `## Paraphrase` (and `**Reading gaps:**`),
    - a compact `**Plan review:**` summary (at most 5 lines: list individually any fix that changed `Criteria`, `Assumptions`, `Out of scope`, or `Landing`, plus counts for wording-only fixes and titles of declined nits),
-   - each Risk Ledger item in 1–3 lines with a `plan.md#L<n>` link. When inline comment tools are available, you may also mirror ledger items as comments on those lines without depending on them.
+   - each Risk Ledger item in 1–3 lines with a `plan.md#L<n>` link. When inline comment tools are available, you may also mirror ledger items as comments on those lines without depending on them,
+   - when `docs/VISION.md` exists, the **Settled by the vision** list: one line per `Confirmed? vision` row with its choice, the quoted line, and a `plan.md#L<n>` link, or `none`.
 
    Then present one `ask_user` call:
    - one entry per ledger item (`Accept (recommended)`, `Change`, `Discuss`),
+   - one entry for the whole **Settled by the vision** list when it is not empty (`Accept all (recommended)`, `Change some`),
    - one final decision entry (`Approve plan`, `Walk me through`, `Request changes`). Recommend `Approve plan` when the ledger has 0–5 single-repo items; recommend `Walk me through` when the ledger has 6+ items or spans multiple repositories.
 
 5. **Handling user choices:**
    - **Walk me through (2-half guided review):** Present Half 1 (*What must be true*: `Problem`, `Criteria`, `Out of scope`, `Assumptions`, `Sources`) first to confirm criteria (confirmation is not approval yet). Then present Half 2 (*What is being built*: `Shape`, `Consumers`, `Surface`, `Landing`), explicitly highlighting any line in Half 1 that changed since Checkpoint 1, and ask for final approval. If chat compacts mid-walkthrough, restart from Half 1 (record no checkpoint state line).
-   - **Change or Discuss:** Resolve `Discuss` items in chat and apply requested `Change` edits to `plan.md`. Re-run `validate_plan.py`, and run the single allowed targeted re-check in [plan-review](plan-review.md) only if `Criteria`, `Shape`, or `Landing` changed. Re-present **only the changed items** plus an updated restatement—never dump the whole plan again. Approval is valid only when every ledger item is accepted and the user explicitly approves.
+   - **Change or Discuss:** Resolve `Discuss` items in chat and apply requested `Change` edits to `plan.md`. Re-run `validate_plan.py`, and run the single allowed targeted re-check in [plan-review](plan-review.md) only if `Criteria`, `Shape`, or `Landing` changed. Re-present **only the changed items** plus an updated restatement—never dump the whole plan again. Approval is valid only when every ledger item and the **Settled by the vision** list are accepted and the user explicitly approves.
    - **Approve:** Write `**Approved**: <YYYY-MM-DD> - user: "<their words>"` (or `user: "Approve plan" (ask_user)` when approved via the form button) in `plan.md`. Unless the user explicitly asked to continue in the current thread (e.g., "approved, build here"), **stop** and output a short copyable prompt in a plaintext code block for starting implementation in a fresh thread (do not create a handoff file or launch a thread automatically):
 
    ```text
