@@ -8,11 +8,11 @@ Test the assumption that would sink everything else. Name it first: they have th
 | --- | --- |
 | One person decides, the price is low, and public channels reach them | [Consumer](validation-consumer.md) |
 | A company buys, or several people must agree | [Business](validation-business.md) |
-| The doubt is whether the result is worth paying for | Deliver it by hand to a few customers, and charge them |
+| The doubt is whether the result is worth paying for | Deliver the result to a few customers before the product exists, and charge them |
 | It works only when two sides show up | Serve one side by hand, and charge for it |
 | The doubt is whether it can be built | A PoC on real data, against a score written in advance |
 
-Before proposing a test done by hand, describe it as a scene: what the customer sees, who does the work, who pays whom, and how many hours a week it takes from the user.
+Before proposing a test done by hand, describe it as a scene: what the customer sees, who does the work, who pays whom, and how many hours a week it takes from the user. When the user has no hours to give, put AI on the work, or build the one slice that can be sold and size it by what it must prove.
 
 A product can need two tests. Run the one with the bigger doubt first, in its cheapest form. Opening a company, paid tools and ads wait for the evidence that justifies them.
 

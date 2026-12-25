@@ -8,4 +8,4 @@ A public page can stand in for the interview. It shows the pain, the product and
 - **Count each step once per visit:** opened, saw the price, clicked a plan, left an email. Tag each channel with its own link.
 - **Read strangers and friends apart.** Friends open out of kindness, so their visits test the page and not the demand.
 
-An email after the price is interest, even when there are many. People say yes more easily than they pay. A good result here earns the next small test, where they give something up: a refundable pre-order, or the first customers served by hand for money. Write that next test on the board together with the go number.
+An email after the price is interest, even when there are many. People say yes more easily than they pay. A good result here earns the next small test, where they give something up: a refundable pre-order, or one small slice of the product, sold to the first customers. Write that next test on the board together with the go number.
