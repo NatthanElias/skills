@@ -14,7 +14,7 @@ Rank what you find, strongest first:
 2. the workaround they keep doing;
 3. what they ask in public, counted: how many posts you read, and how many show this pain;
 4. surveys, with who ran them and what they sell;
-5. your own reasoning, tagged as a guess.
+5. your own reasoning, tagged as a guess. An AI playing the customer belongs here.
 
 List the rival pains that showed up, with your reading of each. The loudest complaint may be one that no product solves.
 
@@ -27,6 +27,6 @@ List the rival pains that showed up, with your reading of each. The loudest comp
 
 ## What can sink it
 
-Three to five reasons this fails, strongest first. "It hurts, but not enough to pay" is always one to answer.
+Three to five reasons, each written as "Fails if", with a named competitor, a number or a mechanism in it. Rank them by damage, by likelihood, and by how cheap they are to check. Check the cheap ones now. "Fails if it hurts, but not enough to pay" is always on the list.
 
 Done when the user accepts the sentence as the pain, and every line on the board has a link or the word guess.

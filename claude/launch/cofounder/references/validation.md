@@ -8,6 +8,7 @@ Test the assumption that would sink everything else. Name it first: they have th
 | --- | --- |
 | One person decides, the price is low, and public channels reach them | [Consumer](validation-consumer.md) |
 | A company buys, or several people must agree | [Business](validation-business.md) |
+| The doubt is whether the result is worth paying for | Deliver it by hand to a few customers, and charge them |
 | It works only when two sides show up | Serve one side by hand, and charge for it |
 | The doubt is whether it can be built | A PoC on real data, against a score written in advance |
 
@@ -21,9 +22,9 @@ Before anything goes out, put on the board:
 
 - the assumption under test;
 - who counts as the right audience, and how many of them;
-- the result that means go, and the result that means change something;
+- the result that means go, the one that means stop, and what you do in between;
 - the date you both read it.
 
-Say that the thresholds are your judgement, and give the reasoning behind each one. A number picked after the results can justify anything.
+Write it as "confirmed if 5 of 8 already paid for a workaround, rejected if fewer than 3 did". Those numbers are only an example. Say that the thresholds are your judgement, and give the reasoning behind each one. Set go higher than the people the user already knows can reach alone. A number picked after the results can justify anything.
 
 Done when the board holds all four, and the user agreed to act on them.

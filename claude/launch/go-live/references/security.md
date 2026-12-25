@@ -5,6 +5,7 @@
 - No keys, tokens or personal addresses in the files, or anywhere in the Git history.
 - Exact dependency versions from the lockfile, and a clean audit.
 - Repository visibility is what the user believes it is.
+- With each setting or secret missing, the app refuses to work instead of opening up. Read the default value, because the name of the setting proves nothing.
 
 ## Input
 

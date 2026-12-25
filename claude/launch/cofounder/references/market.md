@@ -7,7 +7,7 @@ Answer one question: is there room for this, and where?
 Cover the user's country and abroad:
 
 - **Competitors.** What each one does, its price, signs of real use, and where it stops. Then take the closest one and answer what is missing in it.
-- **How people cope today.** Spreadsheet, group chat, consultant, an employee, nothing. Include what they pay for it.
+- **How people cope today.** Spreadsheet, group chat, consultant, an employee, nothing. Include what they pay for it. This is the real competitor. When the answer is nothing, take it as a sign that the pain is weak.
 - **Who already has the audience.** Creators, associations, consultants, vendors.
 - **What can block it.** Terms of the platforms it depends on, regulation, certification, and whether the data can be reached.
 

@@ -40,7 +40,9 @@ Go through every line of [security.md](references/security.md). Each one ends as
 
 ## 5. Publish
 
-Get the user's yes, publish, and check from outside:
+Before publishing, write down the version that is live now and the command that brings it back. When the host offers a preview address, check there first, and find out which database the preview writes to.
+
+Get the user's yes, publish, and check from outside. An address that answers may still be serving the old version.
 
 - every address, with and without `www`, over `http` and `https`;
 - the live page is identical to the local build;
@@ -58,6 +60,6 @@ Done when each finding has been reproduced or rejected, and is on one of the lis
 
 ## 7. Hand it over
 
-Write in the README how to publish a change, what is switched on at the host, and what depends on the user. Remind them to turn on two-factor login at the registrar, the host, the code repository, and the mailbox that receives password resets.
+Write in the README how to publish a change, how to undo one, what is switched on at the host, and what depends on the user. Remind them to turn on two-factor login at the registrar, the host, the code repository, and the mailbox that receives password resets.
 
 Done when someone with only the README could publish the next change.

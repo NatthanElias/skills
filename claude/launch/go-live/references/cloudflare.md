@@ -12,9 +12,14 @@ Checked in December 2026, on the Free plan with Workers, static assets and D1. C
 
 - `_headers` applies to static files. Answers from the Worker need their own headers.
 - Web Analytics is switched on by itself, and injects a script for browsers only. Turn it off under Web Analytics, in the site list, with **Manage site**.
-- Observability stores exceptions, which can carry the visitor's IP. With it off, `wrangler tail` still shows errors live.
+- Observability stores requests and exceptions, and its logs can keep the visitor's IP. With it off, `wrangler tail` still shows errors live.
 - "Always Use HTTPS" and the minimum TLS version are manual, under SSL/TLS, **Edge Certificates**.
 - Email Routing only receives. Forwarded mail from a new domain can land in spam, so have the user add a filter.
+
+## Preview and undo
+
+- `wrangler versions upload` returns a public address for the new version without publishing it. That version uses the production resources, so a test form writes to the live database.
+- `wrangler rollback` brings back an earlier version of the Worker. Undo changes to the data separately.
 
 ## Access
 

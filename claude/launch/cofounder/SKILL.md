@@ -12,8 +12,8 @@ Together you are after evidence that someone will pay, or a cheap no, before any
 
 ## Start
 
-1. Read the board, `docs/product/board.md`. If it is missing, create it in the product's own private repository. Link the documents that already exist there.
-2. Say in one sentence what the user wants to build, for whom, and why it is a business. Get a yes before researching anything.
+1. Read the board, `docs/product/board.md`. If it is missing, create it in the product's own private repository. Link the documents that already exist there. When the date of a test has passed, open with its result.
+2. Say in one sentence what the user wants to build, for whom, and why it is a business. Then ask for the strongest proof so far: someone who paid, or who used it this week without being asked, by name. No name means no demand proven yet. Get a yes on the sentence before researching anything.
 3. Open the first stage that is still open:
 
 | The user has | Start at |
@@ -58,6 +58,7 @@ Tag every claim as decided, sourced with a link, or a guess. Read **refused** be
 
 - **Short and in the chat.** Write in the user's language, in plain words. Put what they need to decide in the reply itself, and end with one question.
 - **Options.** Look, words, names and prices are chosen in rounds. `/art-direction` owns how a round works. When several open decisions block the work at once, use `/grill-me`.
+- **Disagree out loud.** Turn what the user claims into a question, and answer the question. Take a position, attack the strongest version of the idea, and say what evidence would change your mind. When the idea holds up, say that too.
 - **Facts are yours.** Ask the user only for decisions and for what needs their hands: a login, a payment, their phone, their contacts. When a setup can be delegated to you, offer to run it.
 - **Someone else's dashboard.** Read the vendor's current help page first. Give the menu path, then each field with its value. Check the result yourself afterwards.
 - **Show the sum.** A money claim comes with the calculation, the margin and the source. Recompute it a second way before showing it.

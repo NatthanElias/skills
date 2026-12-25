@@ -22,6 +22,6 @@ Draw the two pieces that carry the product before any full screen. When both are
 
 ## Symbol
 
-It must say what the product does at the size of a browser tab. Test it at that size, on light and on dark.
+It must say what the product does at the size of a browser tab. Draw it in one colour first. Test it at 16 pixels, on light and on dark, without a caption. When it needs one, draw again.
 
 Done when the user has locked the name, the two pieces, the signature and the symbol, and the design book records each one.
