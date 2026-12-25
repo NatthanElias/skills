@@ -2,7 +2,7 @@
 
 ## Put it in front of people
 
-Widen the circle in steps: people close to the user, then communities of the right audience, then partners with their own audience. Give each step its own link.
+Widen the circle in steps: people close to the user, then communities of the right audience, then partners with their own audience. Give each step its own link. Go to a partner with something made for them, such as the product answering questions their own audience asked in public.
 
 Write messages in the user's voice. Ask them for the opening line in their own words, and finish it from there. The first message asks for an opinion and for a hand in spreading it. Selling comes later.
 

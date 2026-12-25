@@ -12,6 +12,8 @@ Test the assumption that would sink everything else. Name it first: they have th
 | It works only when two sides show up | Serve one side by hand, and charge for it |
 | The doubt is whether it can be built | A PoC on real data, against a score written in advance |
 
+Before proposing a test done by hand, describe it as a scene: what the customer sees, who does the work, who pays whom, and how many hours a week it takes from the user.
+
 A product can need two tests. Run the one with the bigger doubt first, in its cheapest form. Opening a company, paid tools and ads wait for the evidence that justifies them.
 
 Ask the user whether they can talk to customers for this product, and who they already know. The answer changes per product, so ask every time.

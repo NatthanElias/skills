@@ -22,7 +22,7 @@ List the rival pains that showed up, with your reading of each. The loudest comp
 
 - **Who feels it most**, narrow enough that you could find ten of them.
 - **Who is out for now**, and why.
-- **The cut-off.** Work out the size below which the product cannot pay for itself, and show the arithmetic.
+- **The cut-off.** Work out the size below which the product cannot pay for itself, and show the arithmetic. Say whether the user falls inside it. A founder can feel the pain and still be too small a customer.
 - **For a business buyer**, name the person who uses it, the one who pays and the one who can block it. Name the event that makes them look for a solution.
 
 ## What can sink it

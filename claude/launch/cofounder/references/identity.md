@@ -14,7 +14,7 @@ Load `/art-direction` for this whole stage.
 
 Write `docs/design/design-book.md`. It holds the direction, the references with what to take from each, what to stay away from, colours and type by role, the signature, and the record of what won and lost.
 
-References come before the first mock. Ask the user for theirs, open them as pictures, and write down what each one contributes.
+References come before the first mock. Ask the user for theirs, open them as pictures, and write down what each one contributes. When the user is going out to look for some, hand them a brief that fits on a phone screen: the product in one sentence, its main pieces, the feeling, what to stay away from and what to search for. Ask them to note what they liked in each one, such as colour, type, layout or tone.
 
 ## Two pieces first
 

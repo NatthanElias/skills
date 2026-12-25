@@ -6,8 +6,9 @@ Answer one question: is there room for this, and where?
 
 Cover the user's country and abroad:
 
-- **Competitors.** What each one does, its price, signs of real use, and where it stops. Then take the closest one and answer what is missing in it.
+- **Competitors.** What each one does, its price, signs of real use, and where it stops. Then take the closest one and answer what is missing in it. Before writing that nobody does this, search again where new products appear, such as app stores by release date and launch directories.
 - **How people cope today.** Spreadsheet, group chat, consultant, an employee, nothing. Include what they pay for it. This is the real competitor. When the answer is nothing, take it as a sign that the pain is weak.
+- **A general AI assistant.** Try the job with Claude or ChatGPT and the connectors that exist today. What they already do well is free, so the product has to live in what they leave out.
 - **Who already has the audience.** Creators, associations, consultants, vendors.
 - **What can block it.** Terms of the platforms it depends on, regulation, certification, and whether the data can be reached.
 
