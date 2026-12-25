@@ -108,7 +108,7 @@ These choices keep the instructions small and stable:
 - **Setup owns only its marked parts.** Team text outside the markers survives each sync, and a conflicting edit inside them stops setup.
 - **Instructions name the target behavior.** A hard prohibition comes paired with what to do instead. This is a house rule, not a measured effect.
 - **Each rule has one owner.** Other files link to it.
-- **Borrowing beats inventing.** `feature-workflow` adapts `tlc-spec-lean` 3.2.0, `diagnosing-bugs` adapts Matt Pocock's skill, and `vision` adapts kunchenguid's skill. `ATTRIBUTION.md` files record the changes.
+- **Borrowing beats inventing.** `feature-workflow` adapts `tlc-spec-lean` 3.2.0, `diagnosing-bugs`, `grill-me` and `writing-for-agents` adapt Matt Pocock's skills, and `vision` adapts kunchenguid's skill. `ATTRIBUTION.md` files record the changes.
 
 ## What this asks of you
 
