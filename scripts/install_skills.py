@@ -28,7 +28,9 @@ def main(harness):
     target = args.target.expanduser().resolve()
     if target == source_root or source_root in target.parents:
         parser.error('The destination must be outside the source collection.')
-    sources = sorted(path.parent for path in source_root.glob('*/SKILL.md'))
+    # Skills sit directly under the harness folder, or in its launch/ section.
+    sources = sorted(path.parent for pattern in ('*/SKILL.md', 'launch/*/SKILL.md')
+                     for path in source_root.glob(pattern))
     if not sources:
         parser.error(f'No {harness} skills found next to this installer.')
 

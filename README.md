@@ -12,6 +12,7 @@ To learn why the workflow works the way it does, and what it asks of you, read [
     references/   # Optional supporting guidance
     scripts/      # Optional helpers
   project/        # Project collection: skills/, agents/ and README.md
+  launch/         # Launch skills, claude/ only
 vscode/.github/   # VS Code Copilot team workflow package
 scripts/
   install_codex.py
@@ -57,6 +58,10 @@ The `vscode/.github/` bundle is the source of the shared skills. Each harness fo
 
 "All" means VS Code and the four harness folders. In VS Code, every skill is project-local, because the bundle installs into a repository's `.github/`. The project collections also hold the `plan-reviewer` and `spec-verifier` agents, ported from `vscode/.github/agents/`.
 
+## Launch skills
+
+[`claude/launch/`](claude/launch/README.md) holds `cofounder`, `art-direction`, and `go-live`, which take a product from idea to its first customers. They are global, harness-native Claude Code skills, kept apart because they are not about writing code. `install_claude.py` installs them with the global collection.
+
 ## Project collections
 
 Each project collection ports the VS Code project workflow for one Git repository. Its README lists the skills and agents it contains and the global skills it depends on. Install one into a repository:
@@ -78,6 +83,7 @@ Skills with the same name contain different harness-specific instructions. Insta
 ```bash
 python3 <harness>/writing-for-agents/scripts/check_harness.py <harness>
 python3 <harness>/writing-for-agents/scripts/check_harness.py <harness>/project/skills
+python3 claude/writing-for-agents/scripts/check_harness.py claude/launch
 ```
 
 In this repository, Claude Code and Codex run the matching checker after each skill edit, through `.claude/settings.json` and `.codex/hooks.json`. Codex runs it only after you trust the project and approve the hook in `/hooks`.

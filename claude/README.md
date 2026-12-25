@@ -2,6 +2,8 @@
 
 Eleven skills for Claude Code: Claude Code ports of the shared `vscode/.github` skills, plus `orchestrate`, `escrita-academica`, and `finish-session`.
 
+Three more skills, for launching a product, live apart in [`launch/`](launch/README.md). The installer below copies both groups.
+
 ## Install
 
 From the repository root, preview a user-wide installation, then apply it:
@@ -26,7 +28,7 @@ Invoke a skill as `/skill-name`, for example `/explain`. `adversarial-senior-rev
 The checker requires Python 3 and PyYAML:
 
 ```bash
-python3 claude/writing-for-agents/scripts/check_harness.py claude
+python3 claude/writing-for-agents/scripts/check_harness.py claude claude/launch
 ```
 
 It checks Claude Code frontmatter, invocation fields, duplicate names, and local Markdown links.
