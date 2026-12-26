@@ -43,7 +43,7 @@ We also compared against [impeccable](https://github.com/pbakaus/impeccable) and
 
 ### Official pages
 
-- Cloudflare: [rollbacks](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/), [preview addresses](https://developers.cloudflare.com/workers/versions-and-deployments/preview-urls/), [logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/) and [D1 limits](https://developers.cloudflare.com/d1/platform/pricing/).
+- Cloudflare: [rollbacks](https://developers.cloudflare.com/workers/versions-and-deployments/rollbacks/), [preview addresses](https://developers.cloudflare.com/workers/versions-and-deployments/preview-urls/), [logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/), [D1 limits](https://developers.cloudflare.com/d1/platform/pricing/) and [D1 history](https://developers.cloudflare.com/d1/reference/time-travel/).
 - Brazilian law: linked beside each rule in [`brazil.md`](go-live/references/brazil.md).
 
 ## Test of the honesty rule

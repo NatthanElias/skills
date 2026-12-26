@@ -21,7 +21,7 @@ Done when the user has approved the host, the domain and the monthly cost.
 ## 2. Settle data and law
 
 - Store the least that answers the question the product is asking.
-- Write the privacy page from the code: what is stored, why, where, for how long, who is responsible, and how to leave. Leaving works without a person answering.
+- Write the privacy page from the code: what is stored, why, where, for how long, who is responsible, and how to leave. Leaving works without a person answering. Look up how long the host's automatic backups keep a deleted record, and say it there.
 - Check every third-party name, logo and image, and the wording of prices.
 
 For a Brazilian audience, read [brazil.md](references/brazil.md).
@@ -30,7 +30,7 @@ Done when each stored field appears on the privacy page, and each claim on that 
 
 ## 3. Measure
 
-Count the steps that answer the validation question, once per visit, without cookies. Give the user a way to visit without being counted, a tag for each source, and one command that prints the numbers. Personal data stays out of that report.
+Count the steps that answer the validation question, once per visit, without cookies. Give the user a way to visit without being counted, a tag for each source, and one command that prints the numbers. Personal data stays out of that report. When the page changes, start a new count and keep the old one, so each version has its own numbers.
 
 Done when a test produces known visits and the report shows exactly those.
 
@@ -41,6 +41,8 @@ Go through every line of [security.md](references/security.md). Each one ends as
 ## 5. Publish
 
 Before publishing, write down the version that is live now and the command that brings it back. When the host offers a preview address, check there first, and find out which database the preview writes to.
+
+When the database changes too, change it before the page, and only by adding: new tables, or new columns with a default. The live version keeps working in between, and so does the way back. Test the migration on a copy that holds old records.
 
 Get the user's yes, publish, and check from outside. An address that answers may still be serving the old version.
 

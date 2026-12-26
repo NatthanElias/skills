@@ -14,12 +14,13 @@ Checked in December 2026, on the Free plan with Workers, static assets and D1. C
 - Web Analytics is switched on by itself, and injects a script for browsers only. Turn it off under Web Analytics, in the site list, with **Manage site**.
 - Observability stores requests and exceptions, and its logs can keep the visitor's IP. With it off, `wrangler tail` still shows errors live.
 - "Always Use HTTPS" and the minimum TLS version are manual, under SSL/TLS, **Edge Certificates**.
+- D1 keeps a restorable history that cannot be turned off: 7 days on Free, 30 on Paid. A deleted row stays in it for that long.
 - Email Routing only receives. Forwarded mail from a new domain can land in spam, so have the user add a filter.
 
 ## Preview and undo
 
 - `wrangler versions upload` returns a public address for the new version without publishing it. That version uses the production resources, so a test form writes to the live database.
-- `wrangler rollback` brings back an earlier version of the Worker. Undo changes to the data separately.
+- `wrangler rollback` brings back an earlier version of the Worker. Undo changes to the data separately: `wrangler d1 time-travel info <database>` before a migration prints the point to restore to. Restoring replaces the whole database, including what arrived since.
 
 ## Access
 
