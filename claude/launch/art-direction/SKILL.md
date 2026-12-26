@@ -57,6 +57,7 @@ Each product gets one element that nobody else in its category has, and that ele
 ## Words
 
 - Write the shortest line that says the same thing. Remove a line, and keep it out if nothing is lost.
+- **A headline names the pain.** Two short sentences at most, ending on the word that stings. The sentence that defines the business is a promise, so it goes in the line below, even when it is already approved.
 - Use the word the customer uses.
 - A button says what happens next, and makes it worth the click.
 - Truth is the floor and the tone is positive. Open with the real gain and keep its condition beside it. Label invented examples, and mark missing proof as missing.
@@ -73,6 +74,7 @@ The user decides by comparing. A round shows real versions, never one version wi
 3. **Narrow.** Each round varies fewer things than the last one. Put the finalists side by side with the current version.
 4. **Change what was asked.** "The same as before, except X" means restoring that exact version from history, then changing X.
 5. **Lock.** When the user closes it, record in the design book what won, what lost and why, and which ones are parked.
+6. **Reopen it alone.** When a later decision forces a locked piece to change, that piece gets its own round, apart from the other changes. Put the locked version beside the new ones, and include the smallest edit that satisfies the decision.
 
 **Read the reason behind each remark.** "Too big" may mean "use contrast instead", and "too much" may mean "this product is calm". Write the reason in the design book as a rule, and apply it to the rest of the piece, so the user says it once. A remark the user calls small gets the same treatment.
 
